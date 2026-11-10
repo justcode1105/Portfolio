@@ -19,7 +19,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           port: 21
           # CRITICAL: Specify the target directory as /htdocs/
-          server-dir: /htdocs/
+          server-dir: /methembedev.studio/htdocs/
           # Optional: Exclude files not needed on the server
           exclude: |
             **/.git*
