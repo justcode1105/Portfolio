@@ -1,0 +1,391 @@
+{
+    "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
+    "version": "1.0.0",
+    "generatedTime": 1794301165318,
+    "data": [
+        {
+            "type": "file",
+            "name": ".htaccess",
+            "size": 105,
+            "hash": "04c69f7f8eb36651b62ed872eb64a3ab008fe2de5d6be320df83e2a8210cec0b"
+        },
+        {
+            "type": "folder",
+            "name": "css"
+        },
+        {
+            "type": "folder",
+            "name": "images"
+        },
+        {
+            "type": "folder",
+            "name": "img"
+        },
+        {
+            "type": "file",
+            "name": "index.html",
+            "size": 37936,
+            "hash": "df093e573b354de6e5bdf6e5fcd816e145de952d264eb3b0df163e4425e1289f"
+        },
+        {
+            "type": "folder",
+            "name": "js"
+        },
+        {
+            "type": "file",
+            "name": "readme.txt",
+            "size": 4824,
+            "hash": "8a0af9b204f4890f3e2d9cdb59e4c93461eba9d5e0aa186297c6012b14dd677a"
+        },
+        {
+            "type": "file",
+            "name": "css/bootstrap.min.css",
+            "size": 144877,
+            "hash": "2c0f3dcfe93d7e380c290fe4ab838ed8cadff1596d62697f5444be460d1f876d"
+        },
+        {
+            "type": "folder",
+            "name": "css/font-awesome-4.7.0"
+        },
+        {
+            "type": "file",
+            "name": "css/lightbox.css",
+            "size": 3580,
+            "hash": "2b83caeb6ce96e5fd77a54346cbc72533b4cc399cb746c9ddaa1a63d318cd686"
+        },
+        {
+            "type": "file",
+            "name": "css/owl.carousel.min.css",
+            "size": 3351,
+            "hash": "521410e1fc44780061e09adc980275fb5ea277fd5d9e538454214ec4379ff4bc"
+        },
+        {
+            "type": "file",
+            "name": "css/style.css",
+            "size": 24735,
+            "hash": "4e1236b92fd3c5432329c4ed1e3512e9847961a57ef0e0b479e2b1701673aa1d"
+        },
+        {
+            "type": "file",
+            "name": "css/owl.theme.default.css",
+            "size": 1380,
+            "hash": "9d7055ec6af6954d2df80c0ab274b4e4362dcd9f35a184d74ba923ecb0501df3"
+        },
+        {
+            "type": "file",
+            "name": "images/close.png",
+            "size": 280,
+            "hash": "5d62e6c90005bfb71f6abb440f9e4753681cb23bbd5e60477ab6f442d2f0e69c"
+        },
+        {
+            "type": "file",
+            "name": "images/loading.gif",
+            "size": 8476,
+            "hash": "225aa88b6ab02c06222ec9468d62e15fa188e39cdb9431d1f55401ad380753ed"
+        },
+        {
+            "type": "file",
+            "name": "images/next.png",
+            "size": 1350,
+            "hash": "15b869b02c6fbaa8c6c26445a2dd2d9bad80fd27b1409f8179e5dd89dc89d90a"
+        },
+        {
+            "type": "file",
+            "name": "images/prev.png",
+            "size": 1360,
+            "hash": "7fd9273f20fdb1229c224341271a119020a5eee74ccf6b4605730917c864caf2"
+        },
+        {
+            "type": "file",
+            "name": "img/about.jpg",
+            "size": 60948,
+            "hash": "3ce73671477fde49cef5983652a295e61afb66342510edffb79dd124f9e1cb3e"
+        },
+        {
+            "type": "file",
+            "name": "img/blog-01.jpg",
+            "size": 356824,
+            "hash": "195beba3a02ea16cb4030349e27531acd45108e715c99d70733870d13d5adeaf"
+        },
+        {
+            "type": "file",
+            "name": "img/blog-02.jpg",
+            "size": 273432,
+            "hash": "e96b5aaef5dead808b5fa0a5ba196bea9a43b7c460e4d7fe50bbcbb2a15cb1f5"
+        },
+        {
+            "type": "file",
+            "name": "img/blog-03.jpg",
+            "size": 555228,
+            "hash": "879a99b3d8f3bbc8b4b47105a8681e5fe5c35b1046e91dae2309c0f074ac5af6"
+        },
+        {
+            "type": "file",
+            "name": "img/count-bg.jpg",
+            "size": 566405,
+            "hash": "a59ad527a901c021f78ee860becc992346c5e90e2cf65d6d54cdc9c65be18d5c"
+        },
+        {
+            "type": "file",
+            "name": "img/d.jpg",
+            "size": 20888,
+            "hash": "cddaaa1cc4ed2ed0e174e61536f84973e7587b1a60f364d909c72032948dce00"
+        },
+        {
+            "type": "file",
+            "name": "img/favicon.ico",
+            "size": 4286,
+            "hash": "147abbd1eea3d486f98887da1006c2c9874af82171012841dcf5fdfc279f59d5"
+        },
+        {
+            "type": "file",
+            "name": "img/hero.jpg",
+            "size": 265086,
+            "hash": "fe94c605a8dc0335e6ae41e87089da1c79150fb240624e194c93b3727cf4971f"
+        },
+        {
+            "type": "file",
+            "name": "img/logo.png",
+            "size": 29619,
+            "hash": "be30f9b3d34f2c55af1a2f35c62e61657a95f0dda1aa16d92359b064ec2d987a"
+        },
+        {
+            "type": "file",
+            "name": "img/logo.psd",
+            "size": 101911,
+            "hash": "6a3cba32ec5139c249b076f2e0c8a7102cbcafe9fe1366a8e62a3f1d20620860"
+        },
+        {
+            "type": "file",
+            "name": "img/methembe-logo.png",
+            "size": 70698,
+            "hash": "683d41a66c8ffb3990257a29a5f3e5fcef405a0a3dd88b957776300e6f26fc44"
+        },
+        {
+            "type": "folder",
+            "name": "img/portfolio"
+        },
+        {
+            "type": "file",
+            "name": "img/project-bg.jpg",
+            "size": 133582,
+            "hash": "7fb45a51b256eb9c9c02e04b57106979c782a9b63b3db6f6fe36e5e31928084a"
+        },
+        {
+            "type": "folder",
+            "name": "img/testimonial"
+        },
+        {
+            "type": "file",
+            "name": "js/auto-hiding-bootstrap-navbar.min.js",
+            "size": 329,
+            "hash": "a92c7f151237db3b002d6b88485b2b0fb08fe6ca39c5b3df33f358dbf22ccbcf"
+        },
+        {
+            "type": "file",
+            "name": "js/bootstrap.min.js",
+            "size": 48944,
+            "hash": "e7ed36ceee5450b4243bbc35188afabdfb4280c7c57597001de0ed167299b01b"
+        },
+        {
+            "type": "file",
+            "name": "js/gmaps.min.js",
+            "size": 50300,
+            "hash": "cdd35e2b931a0a7811ff456b17a3f830b65c7ebd1ae4d252987f9e68a1125245"
+        },
+        {
+            "type": "file",
+            "name": "js/jquery-3.3.1.min.js",
+            "size": 149654,
+            "hash": "19755e64d6a48865bacde8d7bd3fc9af385892fc6c44a3d7bbfc8e4a0006cffb"
+        },
+        {
+            "type": "file",
+            "name": "js/jquery.countTo.js",
+            "size": 3761,
+            "hash": "00619814b3b256720a9ffd9408397d0ffe5559ff301d608eb66f585343fd83a2"
+        },
+        {
+            "type": "file",
+            "name": "js/jquery.easypiechart.js",
+            "size": 9332,
+            "hash": "01f6fa6747d031915c3e175d2793306ce0fa8bd2e06fb97539973cd5c70b6477"
+        },
+        {
+            "type": "file",
+            "name": "js/jquery.filterizr.min.js",
+            "size": 22239,
+            "hash": "5f3393a1e54452c703d85aea44b7e09b8c7426467b2dc3c8b249b98a474486b2"
+        },
+        {
+            "type": "file",
+            "name": "js/jquery.paroller.min.js",
+            "size": 2852,
+            "hash": "87100990690119039c5617a05e9ca5c145c256b7fffa798293d8e92f29c29dd9"
+        },
+        {
+            "type": "file",
+            "name": "js/main.js",
+            "size": 5612,
+            "hash": "63736cb956e410b7d920ce56ce264377dd0575fdcedd85a44446abbb2c3dc53e"
+        },
+        {
+            "type": "file",
+            "name": "js/map.js",
+            "size": 189,
+            "hash": "fb838395e9871a02014b107d55713552cc9ec85cf5ce8c5b0cf24722dc3efa20"
+        },
+        {
+            "type": "file",
+            "name": "js/lightbox.js",
+            "size": 20312,
+            "hash": "fa449f61a10bb5dc7020dfa843bfbfd0b8336b8675f36858674d8731df166e58"
+        },
+        {
+            "type": "file",
+            "name": "js/owl.carousel.min.js",
+            "size": 44342,
+            "hash": "a53c43f834b32309b084ea9314df8307e9c78cee2202c6e07f216ae4ae5b704d"
+        },
+        {
+            "type": "file",
+            "name": "js/scrollIt.min.js",
+            "size": 1418,
+            "hash": "17bce6dedd29059fce26b193a91924e9901e41370999e6147505dd25b319c1ce"
+        },
+        {
+            "type": "file",
+            "name": "js/popper.min.js",
+            "size": 19643,
+            "hash": "a9c8f94acc72b765f50d0c9043bae4e64e3ce9b8394b521eb0ad24d817729372"
+        },
+        {
+            "type": "file",
+            "name": "js/waypoints.min.js",
+            "size": 8044,
+            "hash": "a0fded691aed767f851011cd3185b928619298a21a0fbdad4808a9e88b490833"
+        },
+        {
+            "type": "file",
+            "name": "js/validator.js",
+            "size": 65417,
+            "hash": "1dcdc0e75d6ff1606743841ec6085b647bcf1da10072dae067bd15e7682d18e4"
+        },
+        {
+            "type": "folder",
+            "name": "css/font-awesome-4.7.0/css"
+        },
+        {
+            "type": "folder",
+            "name": "css/font-awesome-4.7.0/fonts"
+        },
+        {
+            "type": "file",
+            "name": "img/portfolio/portfolio-01.jpg",
+            "size": 202207,
+            "hash": "8b26d11886c7189ff526acebdf1d0a0e680baddf1bd47979085e91451a8f3601"
+        },
+        {
+            "type": "file",
+            "name": "img/portfolio/portfolio-02.jpg",
+            "size": 223634,
+            "hash": "504d7912d85b257bd22db19f22a5d5b928aebbf37b6d9527caf0eaa98546477a"
+        },
+        {
+            "type": "file",
+            "name": "img/portfolio/portfolio-03.jpg",
+            "size": 202945,
+            "hash": "263d7f6b2e4a50a970eed9b1eafea23c54b3a3e85552380f8e770e5da9c0fd2d"
+        },
+        {
+            "type": "file",
+            "name": "img/portfolio/portfolio-04.jpg",
+            "size": 171923,
+            "hash": "41d1157ac9ee29f968440e6e6d960ea0d1e256c22442e94b4d1afe4945389ed3"
+        },
+        {
+            "type": "file",
+            "name": "img/portfolio/portfolio-06.jpg",
+            "size": 147297,
+            "hash": "0b0024b5ce6586621d717fcddf09a4a558982f338d321dfb4094f094b00d8d9e"
+        },
+        {
+            "type": "file",
+            "name": "img/testimonial/test-01.jpg",
+            "size": 190167,
+            "hash": "e88c0a2761ac4a83247ea7f3c8361467e91bdb6cff923b5b1f716cc3cfd60563"
+        },
+        {
+            "type": "file",
+            "name": "img/portfolio/portfolio-05.jpg",
+            "size": 144424,
+            "hash": "e1aafcfeb1b20705d226351390201a56642049c87d14631fea5a362f0fa7c225"
+        },
+        {
+            "type": "file",
+            "name": "img/testimonial/test-02.jpg",
+            "size": 106480,
+            "hash": "00c9a03ab7e5d8c5b6d5e2512581ea79fc265a2321dbdc62d25985b13a95a6cc"
+        },
+        {
+            "type": "file",
+            "name": "img/testimonial/test-04.jpg",
+            "size": 144974,
+            "hash": "d6ffc2392db47faa7b21271158cf81de561ead857755de1e0add0d3f4ec88a0e"
+        },
+        {
+            "type": "file",
+            "name": "img/testimonial/test-03.jpg",
+            "size": 195567,
+            "hash": "45b61cbfa428a11324853c931a2107505dd523f6e80e417a4a8e82e91f399747"
+        },
+        {
+            "type": "file",
+            "name": "img/testimonial/test-05.jpg",
+            "size": 240497,
+            "hash": "fc7a4a5aca5d2563bbb49721be65c614c53fdc3fb1cdfb26ea4edafed9db9c20"
+        },
+        {
+            "type": "file",
+            "name": "css/font-awesome-4.7.0/css/font-awesome.min.css",
+            "size": 31000,
+            "hash": "799aeb25cc0373fdee0e1b1db7ad6c2f6a0e058dfadaa3379689f583213190bd"
+        },
+        {
+            "type": "file",
+            "name": "css/font-awesome-4.7.0/fonts/FontAwesome.otf",
+            "size": 134808,
+            "hash": "444dd4366615ffc4a16d012b2fa90137065d3ccb410fa6fd5e4ddd7b5e4ffcd5"
+        },
+        {
+            "type": "file",
+            "name": "css/font-awesome-4.7.0/fonts/fontawesome-webfont.eot",
+            "size": 165742,
+            "hash": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979"
+        },
+        {
+            "type": "file",
+            "name": "css/font-awesome-4.7.0/fonts/fontawesome-webfont.svg",
+            "size": 444379,
+            "hash": "ad6157926c1622ba4e1d03d478f1541368524bfc46f51e42fe0d945f7ef323e4"
+        },
+        {
+            "type": "file",
+            "name": "css/font-awesome-4.7.0/fonts/fontawesome-webfont.ttf",
+            "size": 165548,
+            "hash": "aa58f33f239a0fb02f5c7a6c45c043d7a9ac9a093335806694ecd6d4edc0d6a8"
+        },
+        {
+            "type": "file",
+            "name": "css/font-awesome-4.7.0/fonts/fontawesome-webfont.woff",
+            "size": 98024,
+            "hash": "ba0c59deb5450f5cb41b3f93609ee2d0d995415877ddfa223e8a8a7533474f07"
+        },
+        {
+            "type": "file",
+            "name": "css/font-awesome-4.7.0/fonts/fontawesome-webfont.woff2",
+            "size": 77160,
+            "hash": "2adefcbc041e7d18fcf2d417879dc5a09997aa64d675b7a3c4b6ce33da13f3fe"
+        }
+    ]
+}
