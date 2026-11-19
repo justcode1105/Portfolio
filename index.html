@@ -2,50 +2,20 @@
 <html lang="en">
 
 <head>
-    <meta name="google-adsense-account" content="ca-pub-4986824072769594">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4986824072769594"
-     crossorigin="anonymous"></script>
     <meta charset="utf-8">
-
-    <!-- Always force latest IE rendering engine -->
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-    <!-- Mobile Specific Meta -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <meta name="description" content="Methembe Nyoni is an IT student and aspiring developer sharing practical projects, web development work, and learning resources.">
-    <meta name="keywords" content="Methembe Nyoni, IT student, web development, software projects, portfolio">
+    <meta name="description" content="The DevBlog: a practical, human-curated collection of ideas, tools, and stories for people building on the web.">
+    <meta name="keywords" content="developer blog, web development, technology digest, Methembe Nyoni">
     <meta name="author" content="Methembe Nyoni">
-    <link rel="canonical" href="https://methembedev.studio/">
-
-    <!-- TITLE -->
-    <title>MethembeDev | IT Student &amp; Developer</title>
-
-    <!-- FAVICON -->
-    <link href="img/favicon.ico" rel="icon">
-
-    <!-- BOOTSTRAP CSS -->
+    <link rel="canonical" href="https://digest.thedevblog.tech/">
+    <title>The DevBlog</title>
+    <link href="img/digest-icon.png" rel="icon">
     <link rel="stylesheet" href="css/bootstrap.min.css">
-
-    <!-- FONT-AWESOME -->
     <link rel="stylesheet" href="css/font-awesome-4.7.0/css/font-awesome.min.css">
-
-    <!-- OWL CAROUSEL -->
-    <link href="css/owl.carousel.min.css" rel="stylesheet">
-    <link href="css/owl.theme.default.min.css" rel="stylesheet">
-
-    <!-- LIGHTBOX -->
-    <link rel=" stylesheet" href="css/lightbox.css">
-
-    <!--Style CSS file-->
-    <link rel=" stylesheet" href="css/style.css">
-
-
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
-
-    <!-- ====== PRELOADER ======  -->
+<body class="digest-site">
     <div class="preloader">
         <div class="d-table">
             <div class="d-table-cell align-middle">
@@ -56,744 +26,127 @@
             </div>
         </div>
     </div>
-    <!-- ======END PRELOADER ======  -->
 
-    <!-- ======START NAVGITION ======  -->
-    <nav class="navbar navbar-expand-lg">
-        <!-- logo -->
-        <a class="navbar-brand" href="#home">
-            <img src="img/methembe-logo.png" alt="Methembe logo" class="logo">
-        </a>
-
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarText">
-            <span class="icon-bar"><i class="fa fa-bars fa-2x"></i></span>
-        </button>
-        <!--End of Resposive Toggle icon-->
-
-        <div class="collapse navbar-collapse" id="navbarText">
-
-            <!--Main menu navigation list-->
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="#home" data-scroll-nav="0">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="about.html">About</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#services" data-scroll-nav="2">Services</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#portfolio" data-scroll-nav="3">Portfolio</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#blog" data-scroll-nav="4">Blog</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="contact.html">Contact</a>
-                </li>
-            </ul>
-            <!--End of Main menu navigation list-->
-        </div>
-        <!--End of resposive collapse class-->
-    </nav>
-    <!-- ====== END NAVGITION ======  -->
-
-    <!-- =======START HEADER=========== -->
-    <header class="home jumbotron" data-paroller-factor="0.5" data-paroller-factor-xs="0.2"
-        data-paroller-factor-sm="-0.2" id="home" data-scroll-index="0">
+    <nav class="navbar navbar-expand-lg digest-nav">
         <div class="container">
-            <div class="row align-items-center">
-
-                <div class="col-lg-12">
-                    <div class="home-content mt-md-5 mt-sm-5 text-center">
-                        <h1 class="mb-3">Hi, I’m Methembe</h1>
-                        <h4 class="mb-5">Freelance Creative & Professional<br>IT Services</h4>
-                        <a href="#contact" class="y-button">GET IN TOUCH</a>
-                    </div>
-                </div>
-
+            <a class="navbar-brand digest-brand" href="#home">
+                <img class="brand-icon" src="img/digest-icon.png" alt="">
+                <span><b>The DevBlog<strong>.</strong></b></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarText" aria-label="Toggle navigation">
+                <span class="icon-bar"><i class="fa fa-bars"></i></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav ml-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#latest">Latest</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#topics">Topics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About the editor</a></li>
+                    <li class="nav-item"><a class="nav-link digest-nav-cta" href="contact.html">Say hello <i class="fa fa-arrow-right"></i></a></li>
+                </ul>
             </div>
         </div>
-    </header>
-    <!-- ====== END HEADER ======  -->
+    </nav>
+    <div class="digest-subnav">
+        <div class="container">
+            <a class="subnav-brand" href="#home">THE DEVBLOG NEWS</a>
+            <a href="#latest">LATEST</a>
+            <a href="#topics">TRENDING</a>
+            <a href="https://digest.thedevblog.tech" target="_blank" rel="noopener noreferrer">MORE STORIES</a>
+        </div>
+    </div>
 
-    <!-- Scroll to Top -->
+    <main>
+        <header class="digest-hero" id="home">
+            <div class="container">
+                <div class="row align-items-end">
+                    <div class="col-lg-8">
+                        <p class="eyebrow"><span></span> A thoughtful technology digest</p>
+                        <h1>Stay Ahead of the Stack.</h1>
+                        <p class="hero-intro">Your daily digest of modern technology. We cut through the noise to bring you the latest in AI, software engineering, emerging tech, and the tools shaping our digital future—curated with real-world context.</p>
+                        <div class="hero-actions">
+                            <a class="digest-button" href="#latest">Explore the digest <i class="fa fa-arrow-down"></i></a>
+                            <a class="text-link" href="#about">Meet the editor <i class="fa fa-long-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 d-none d-lg-block">
+                        <div class="hero-note">
+                            <span class="note-number">01</span>
+                            <p>“A good article should leave you with something you can try today.”</p>
+                            <small>— Methembe Nyoni, editor</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="digest-strip">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 strip-item"><span class="strip-icon"><i class="fa fa-book"></i></span><div><strong>Curated reading</strong><small>Less noise, more signal</small></div></div>
+                    <div class="col-md-4 strip-item"><span class="strip-icon"><i class="fa fa-lightbulb-o"></i></span><div><strong>Practical thinking</strong><small>Ideas made usable</small></div></div>
+                    <div class="col-md-4 strip-item"><span class="strip-icon"><i class="fa fa-code"></i></span><div><strong>Built in public</strong><small>Learning as we go</small></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="digest-section latest-section" id="latest">
+            <div class="container">
+                <div class="section-heading-row">
+                    <div><p class="eyebrow"><span></span> Fresh from the notebook</p><h2>Latest notes</h2></div>
+                    <a class="text-link" href="about.html">View the archive <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="row">
+                    <div class="col-lg-7">
+                        <article class="feature-card">
+                            <a class="feature-image" href="https://digest.thedevblog.tech" target="_blank" rel="noopener noreferrer"><img src="img/blog-01.jpg" alt="Abstract illustration for web development notes"><span class="card-label">Featured note</span></a>
+                            <div class="feature-copy"><p class="post-meta">WEB DEVELOPMENT <span>·</span> 6 MIN READ</p><h3>A practical way to keep learning web development</h3><p>Strong foundations come from understanding the browser, building small projects, and taking time to review what worked.</p><a class="text-link" href="https://digest.thedevblog.tech" target="_blank" rel="noopener noreferrer">Read the note <i class="fa fa-long-arrow-right"></i></a></div>
+                        </article>
+                    </div>
+                    <div class="col-lg-5">
+                        <article class="small-post">
+                            <a href="https://digest.thedevblog.tech" target="_blank" rel="noopener noreferrer"><img src="img/blog-02.jpg" alt="Abstract illustration for interface design"></a>
+                            <div><p class="post-meta">DESIGN <span>·</span> 4 MIN READ</p><h3>Designing interfaces for real people</h3><a class="text-link" href="https://digest.thedevblog.tech" target="_blank" rel="noopener noreferrer">Read more <i class="fa fa-long-arrow-right"></i></a></div>
+                        </article>
+                        <article class="small-post">
+                            <a href="https://digest.thedevblog.tech" target="_blank" rel="noopener noreferrer"><img src="img/blog-03.jpg" alt="Abstract illustration for portfolio advice"></a>
+                            <div><p class="post-meta">CAREER <span>·</span> 5 MIN READ</p><h3>What makes a portfolio useful?</h3><a class="text-link" href="https://digest.thedevblog.tech" target="_blank" rel="noopener noreferrer">Read more <i class="fa fa-long-arrow-right"></i></a></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="topics-section" id="topics">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5"><p class="eyebrow"><span></span> Find your next rabbit hole</p><h2>Explore by<br><em>curiosity.</em></h2><p class="topics-copy">A growing collection of notes for wherever you are in your journey.</p></div>
+                    <div class="col-lg-7"><div class="topic-grid"><a href="#latest">Web development <i class="fa fa-arrow-up"></i></a><a href="#latest">Design &amp; UX <i class="fa fa-arrow-up"></i></a><a href="#latest">Tools &amp; workflow <i class="fa fa-arrow-up"></i></a><a href="#latest">Career &amp; learning <i class="fa fa-arrow-up"></i></a></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="editor-section" id="about">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5"><div class="editor-image"><img src="img/about.jpg" alt="Methembe Nyoni"></div></div>
+                    <div class="col-lg-7"><p class="eyebrow"><span></span> Behind the blog</p><h2>Hi, I’m <em>Methembe.</em></h2><p class="editor-lead">I’m an IT student and developer learning in public, one project and one question at a time.</p><p>I created The DevBlog to collect the lessons, tools, and perspectives that make building for the web feel a little clearer. This is part editorial desk, part personal portfolio, and always a work in progress.</p><div class="editor-links"><a class="digest-button" href="about.html">More about me</a><a class="text-link" href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer">See my work <i class="fa fa-long-arrow-right"></i></a></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="subscribe-section">
+            <div class="container"><div class="subscribe-box"><div><p class="eyebrow"><span></span> Stay curious</p><h2>Good ideas, delivered occasionally.</h2><p>No noise. Just useful notes and links for your next build.</p></div><form action="contact.html"><label class="sr-only" for="email">Email address</label><div class="subscribe-form"><input id="email" type="email" placeholder="Your email address" required><button type="submit">Subscribe <i class="fa fa-arrow-right"></i></button></div></form></div></div>
+        </section>
+    </main>
+
+    <footer class="digest-footer">
+        <div class="container"><div class="footer-main"><a class="digest-brand" href="#home"><img class="brand-icon" src="img/digest-icon.png" alt=""><span>The DevBlog</span></a><p>Stay Ahead of the Stack.</p><div class="footer-social"><a href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa fa-github"></i></a><a href="contact.html" aria-label="Contact"><i class="fa fa-envelope"></i></a></div></div><div class="footer-bottom"><span>&copy; 2026 The DevBlog</span><span><a href="privacy-policy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="disclaimer.html">Disclaimer</a></span></div></div>
+    </footer>
     <div id="scroll-to-top"><i class="fa fa-arrow-up fa-fw"></i></div>
 
-    <!-- ====== START ABOUT ======  -->
-    <section class="about padding" id="about" data-scroll-index="1">
-
-        <div class="container">
-            <div class="row align-items-center">
-
-                <!--about image-->
-                <div class="col-lg-6">
-                    <div class="about_img_box">
-                        <div class="about_img">
-                            <img src="img/about.jpg" class="img-fluid" alt="about-image">
-                        </div>
-                        <div class="experience_box">
-                            <h3>Open</h3>
-                            <span>To Work</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!--about content-->
-                <div class="col-lg-6">
-                    <div class="about_content_box section-title">
-                        <h2 class="title">Introduction About Me</h2>
-                        <div class="about_text">
-                            <p>I’m Methembe Nyoni, an Information Technology student with a growing interest in web development, software engineering, and practical problem-solving. I use this site to document my work and share what I learn along the way.</p>
-                            <p>My current focus is building clean, responsive websites and understanding how software connects to real people. I am always improving my skills in HTML, CSS, JavaScript, and modern development practices.</p>
-                        </div>
-                        <div>
-                            <a href="#contact" class="y-button mr-3">HIRE ME</a>
-                            <a href="about.html" class="y-button">READ MY STORY</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- ====== END ABOUT======  -->
-
-    <!-- ====== START SERVICES ======  -->
-    <section class="services padding" id="services" data-scroll-index="2">
-        <div class="container">
-
-            <!--service Title-->
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-title">
-                        <h3 class="title mb-3">Services</h3>
-                        <p>I am developing skills across the full process of creating useful digital experiences, from planning the layout to writing maintainable front-end code.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!--service list-->
-            <div class="row">
-
-                <!--single service-->
-                <div class="col-lg-6">
-                    <div class="single-sevices bg-white">
-                        <i class="fa fa-paint-brush fa-2x"></i>
-                        <a href="#portfolio">
-                            <h4 class="title">Web Design</h4>
-                        </a>
-                        <p>Responsive layouts that work across screen sizes and communicate clearly, with accessibility and usability in mind.</p>
-                    </div>
-                </div>
-
-                <!--single service-->
-                <div class="col-lg-6">
-                    <div class="single-sevices bg-white">
-                        <i class="fa fa-desktop fa-2x"></i>
-                        <a href="#portfolio">
-                            <h4 class="title">Front-End Development</h4>
-                        </a>
-                        <p>Modern HTML, CSS, and JavaScript used to turn ideas into structured, interactive, and dependable web pages.</p>
-                    </div>
-                </div>
-
-                <!--single service-->
-                <div class="col-lg-6">
-                    <div class="single-sevices bg-white">
-                        <i class="fa fa-desktop fa-2x"></i>
-                        <a href="#portfolio">
-                            <h4 class="title">Web Development</h4>
-                        </a>
-                        <p>Practical websites built with a focus on clean structure, useful content, search-friendly pages, and straightforward maintenance.</p>
-                    </div>
-                </div>
-
-                <!--single service-->
-                <div class="col-lg-6">
-                    <div class="single-sevices bg-white">
-                        <i class="fa fa-sticky-note fa-2x"></i>
-                        <a href="#about">
-                            <h4 class="title">Learning &amp; Research</h4>
-                        </a>
-                        <p>Continual learning through tutorials, coursework, experiments, and careful research of reliable technical resources.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- ====== END SERVICES ======  -->
-
-    <!-- ====== START PORTFOLIO ======  -->
-    <section class="portfolio padding" id="portfolio" data-scroll-index="3">
-        <div class="container">
-
-            <!-- START PORTFOLIO SECTION TITLE -->
-            <div class="section-title">
-                <h2 class="title">Latest Work</h2>
-            </div>
-
-            <!-- END PORTFOLIO SECTION TITLE -->
-
-
-            <div class="row">
-                <!--START PORTFOLIO CONTENT -->
-                <div class="filtr-container">
-
-                    <!-- PORTFOLIO ITEM-->
-                    <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 filtr-item" data-category="1">
-                        <div class="port-caption">
-                            <!-- PORTFOLIO IMAGE -->
-                            <img src="img/portfolio/portfolio-01.jpg" alt="portfolio-01" />
-                            <!-- PORTFOLIO TITLE -->
-                            <div class="overlay">
-                                <div class="view-more">
-                                    <h5 class="title mb-3">Responsive Website</h5>
-                                    <a href="img/portfolio/portfolio-01.jpg" data-lightbox="mygallery"
-                                        data-title="This is a caption for this photo">
-                                        <i class="fa fa-arrows-alt fa-lg fa-fw"></i>
-                                    </a>
-                                    <a href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="View project repository">
-                                        <i class="fa fa-link fa-lg fa-fw"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- PORTFOLIO ITEM-->
-                    <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 filtr-item" data-category="2">
-                        <div class="port-caption">
-                            <!-- PORTFOLIO IMAGE -->
-                            <img src="img/portfolio/portfolio-02.jpg" alt="portfolio-02" />
-                            <!-- PORTFOLIO TITLE -->
-                            <div class="overlay">
-                                <div class="view-more">
-                                    <h5 class="title mb-3">UI Concept</h5>
-                                    <a href="img/portfolio/portfolio-02.jpg" data-lightbox="mygallery"
-                                        data-title="This is a caption for this photo">
-                                        <i class="fa fa-arrows-alt fa-lg fa-fw"></i>
-                                    </a>
-                                    <a href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="View project repository">
-                                        <i class="fa fa-link fa-lg fa-fw"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- PORTFOLIO ITEM-->
-                    <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 filtr-item" data-category="3">
-                        <div class="port-caption">
-                            <!-- PORTFOLIO IMAGE -->
-                            <img src="img/portfolio/portfolio-03.jpg" alt="portfolio-03" />
-                            <!-- PORTFOLIO TITLE -->
-                            <div class="overlay">
-                                <div class="view-more">
-                                    <h5 class="title mb-3">Web Application</h5>
-                                    <a href="img/portfolio/portfolio-03.jpg" data-lightbox="mygallery"
-                                        data-title="This is a caption for this photo">
-                                        <i class="fa fa-arrows-alt fa-lg fa-fw"></i>
-                                    </a>
-                                    <a href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="View project repository">
-                                        <i class="fa fa-link fa-lg fa-fw"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- PORTFOLIO ITEM-->
-                    <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 filtr-item" data-category="4">
-                        <div class="port-caption">
-                            <!-- PORTFOLIO IMAGE -->
-                            <img src="img/portfolio/portfolio-04.jpg" alt="portfolio-04" />
-                            <!-- PORTFOLIO TITLE -->
-                            <div class="overlay">
-                                <div class="view-more">
-                                    <h5 class="title mb-3">Personal Project</h5>
-                                    <a href="img/portfolio/portfolio-04.jpg" data-lightbox="mygallery"
-                                        data-title="This is a caption for this photo">
-                                        <i class="fa fa-arrows-alt fa-lg fa-fw"></i>
-                                    </a>
-                                    <a href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="View project repository">
-                                        <i class="fa fa-link fa-lg fa-fw"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- PORTFOLIO ITEM-->
-                    <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 filtr-item" data-category="5">
-                        <div class="port-caption">
-                            <!-- PORTFOLIO IMAGE -->
-                            <img src="img/portfolio/portfolio-05.jpg" alt="portfolio-05" />
-                            <!-- PORTFOLIO TITLE -->
-                            <div class="overlay">
-                                <div class="view-more">
-                                    <h5 class="title mb-3">Digital Design</h5>
-                                    <a href="img/portfolio/portfolio-05.jpg" data-lightbox="mygallery"
-                                        data-title="This is a caption for this photo">
-                                        <i class="fa fa-arrows-alt fa-lg fa-fw"></i>
-                                    </a>
-                                    <a href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="View project repository">
-                                        <i class="fa fa-link fa-lg fa-fw"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- PORTFOLIO ITEM-->
-                    <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4 filtr-item" data-category="6">
-                        <div class="port-caption">
-                            <!-- PORTFOLIO IMAGE -->
-                            <img src="img/portfolio/portfolio-06.jpg" alt="portfolio-06" />
-                            <!-- PORTFOLIO TITLE -->
-                            <div class="overlay">
-                                <div class="view-more">
-                                    <h5 class="title mb-3">Development Study</h5>
-                                    <a href="img/portfolio/portfolio-06.jpg" data-lightbox="mygallery"
-                                        data-title="This is a caption for this photo">
-                                        <i class="fa fa-arrows-alt fa-lg fa-fw"></i>
-                                    </a>
-                                    <a href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="View project repository">
-                                        <i class="fa fa-link fa-lg fa-fw"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!--END PORTFOLIO CONTENT -->
-            </div>
-        </div>
-    </section>
-    <!-- ====== END PORTFOLIO ======  -->
-
-    <!--====== PROJECT AREA ======-->
-    <section class="project-area padding" style="background-image: url(img/project-bg.jpg)">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8">
-                    <div class="section-title">
-                        <h3 class="title">Have a project in mind?</h3>
-                        <p>I am open to student collaborations, learning-focused projects, and practical opportunities that allow me to contribute and grow.</p>
-                        <a class="y-button mt-25" href="contact.html">Contact me</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!--====== END PROJECT AREA ======-->
-
-    <!-- ====== START TESTIMONIALS======  -->
-    <section class="testi-area padding">
-        <div class="container">
-
-            <div class="row">
-                <!--start section heading-->
-                <div class="col-lg-12">
-                    <div class="section-title">
-                        <h2 class="title">How I Approach My Work</h2>
-                        <p>My projects are guided by practical learning, clear communication, and attention to the people who will use what I build.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!--start testimonial carousel-->
-            <div class="testi-carousel owl-carousel">
-
-                <!--start testimonial single-->
-                <div class="testi-single text-center">
-                    <div class="client-info">
-                        <div class="client-img">
-                            <img src="img/testimonial/test-01.jpg" class="img-fluid" alt="testimonial-image">
-                        </div>
-                        <div class="client-details">
-                            <h4>Usability</h4>
-                            <p>Build for people</p>
-                        </div>
-                    </div>
-                    <div class="client-comment">
-                        <span><i class="fa fa-quote-left"></i></span>
-                        <p class="mb-2"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
-                                class="fa fa-star"></i><i class="fa fa-star"></i></p>
-                        <p>I consider readability, navigation, keyboard access, and mobile use from the beginning rather than as an afterthought.</p>
-
-                    </div>
-                </div>
-                <!--end testimonial single-->
-
-                <!--start testimonial single-->
-                <div class="testi-single text-center">
-                    <div class="client-info">
-                        <div class="client-img">
-                            <img src="img/testimonial/test-02.jpg" class="img-fluid" alt="testimonial-image">
-                        </div>
-                        <div class="client-details">
-                            <h4>Clean Code</h4>
-                            <p>Structure that lasts</p>
-                        </div>
-                    </div>
-                    <div class="client-comment">
-                        <span><i class="fa fa-quote-left"></i></span>
-                        <p class="mb-2"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
-                                class="fa fa-star"></i><i class="fa fa-star"></i></p>
-                        <p>I aim to make my code understandable through consistent formatting, meaningful names, and sensible separation of responsibilities.</p>
-
-                    </div>
-                </div>
-                <!--end testimonial single-->
-
-                <!--start testimonial single-->
-                <div class="testi-single text-center">
-                    <div class="client-info">
-                        <div class="client-img">
-                            <img src="img/testimonial/test-03.jpg" class="img-fluid" alt="testimonial-image">
-                        </div>
-                        <div class="client-details">
-                            <h4>Continuous Learning</h4>
-                            <p>Improve with practice</p>
-                        </div>
-                    </div>
-                    <div class="client-comment">
-                        <span><i class="fa fa-quote-left"></i></span>
-                        <p class="mb-2"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
-                                class="fa fa-star"></i><i class="fa fa-star"></i></p>
-                        <p>Every project is an opportunity to test an idea, identify gaps in my knowledge, and leave the solution better than I found it.</p>
-
-                    </div>
-                </div>
-                <!--end testimonial single-->
-
-                <!--start testimonial single-->
-                <div class="testi-single text-center">
-                    <div class="client-info">
-                        <div class="client-img">
-                            <img src="img/testimonial/test-04.jpg" class="img-fluid" alt="testimonial-image">
-                        </div>
-                        <div class="client-details">
-                            <h4>Honest Progress</h4>
-                            <p>Learn in public</p>
-                        </div>
-                    </div>
-                    <div class="client-comment">
-                        <span><i class="fa fa-quote-left"></i></span>
-                        <p class="mb-2"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
-                                class="fa fa-star"></i><i class="fa fa-star"></i></p>
-                        <p>I document what works, what does not, and what I would improve next. Good software development includes reflection.</p>
-
-                    </div>
-                </div>
-                <!--end testimonial single-->
-
-                <!--start testimonial single-->
-                <div class="testi-single text-center">
-                    <div class="client-info">
-                        <div class="client-img">
-                            <img src="img/testimonial/test-05.jpg" class="img-fluid" alt="testimonial-image">
-                        </div>
-                        <div class="client-details">
-                            <h4>Responsible Use</h4>
-                            <p>Privacy matters</p>
-                        </div>
-                    </div>
-                    <div class="client-comment">
-                        <span><i class="fa fa-quote-left"></i></span>
-                        <p class="mb-2"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
-                                class="fa fa-star"></i><i class="fa fa-star"></i></p>
-                        <p>I respect user privacy, keep data collection intentional, and avoid adding features or content that serve no clear purpose.</p>
-
-                    </div>
-                </div>
-                <!--end testimonial single-->
-            </div>
-            <!--end testimonial carousel-->
-        </div>
-    </section>
-    <!-- ====== END TESTIMONIALS======  -->
-
-    <!-- ====== START BLOG ======  -->
-    <section class="blog-area padding" id="blog" data-scroll-index="4">
-        <div class="container">
-
-            <!--blog title-->
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-title">
-                        <h3 class="title">My learning notes</h3>
-                    </div>
-                </div>
-            </div>
-
-            <!--single blog-->
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-sm-8 mt-5">
-                    <div class="single-blog mt-30">
-                        <div class="blog-thumb">
-                            <img src="img/blog-01.jpg" alt="blog-image">
-                            <div class="blog-overlay">
-                                <a href="about.html" aria-label="Read more"><i class="fa fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                        <div class="blog-content mt-3">
-                            <span>Web development</span>
-                            <ul>
-                                <li>IT study guide</li>
-                            </ul>
-                            <div>
-                                <h4 class="title">A Practical Approach to Learning Web Development</h4>
-                                <p>Strong foundations come from understanding the browser, building small projects, testing ideas, and reviewing what can be improved.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!--single blog-->
-                <div class="col-lg-4 col-md-6 col-sm-8 mt-5">
-                    <div class="single-blog mt-30">
-                        <div class="blog-thumb">
-                            <img src="img/blog-02.jpg" alt="blog-image">
-                            <div class="blog-overlay">
-                                <a href="about.html" aria-label="Read more"><i class="fa fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                        <div class="blog-content mt-3">
-                            <span>Design basics</span>
-                            <ul>
-                                <li>Student resource</li>
-                            </ul>
-                            <div>
-                                <h4 class="title">Designing Interfaces for Real Users</h4>
-                                <p>Simple navigation, readable content, consistent spacing, and clear feedback can make a small project easier and more comfortable to use.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!--single blog-->
-                <div class="col-lg-4 col-md-6 col-sm-8 mt-5">
-                    <div class="single-blog mt-30">
-                        <div class="blog-thumb">
-                            <img src="img/blog-03.jpg" alt="blog-image">
-                            <div class="blog-overlay">
-                                <a href="about.html" aria-label="Read more"><i class="fa fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                        <div class="blog-content mt-3">
-                            <span>Professional growth</span>
-                            <ul>
-                                <li>Career preparation</li>
-                            </ul>
-                            <div>
-                                <h4 class="title">Building a Useful IT Student Portfolio</h4>
-                                <p>A portfolio should explain your process, show authentic work, and describe the decisions behind each project rather than only displaying images.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- ====== END BLOG ======  -->
-
-    <!-- ====== START SUBSCRIBE ======  -->
-    <section class="subscribe text-center">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12">
-                    <div class="subs-container">
-                        <h2 class="title mb-3">Follow the Learning Journey</h2>
-                        <p>Project updates and practical IT study notes will be shared here as the portfolio grows.</p>
-                        <form class="form mt-3">
-                            <div class="form-check mb-3"> <label class="form-check-label"> <input type="checkbox"
-                                        name="checkbox"> <small>Yes, I would like to receive communications by email.
-                                    </small></label>
-                            </div>
-                            <div class="input-group">
-                                <input name="email" type="email" class="form-control" placeholder="Enter your email"
-                                    required>
-                                <button class="btn" type="submit"><i class="fa fa-paper-plane"></i></button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- ======== END SUBSCRIBE ====== -->
-
-    <!-- ====== START CONTACT ======  -->
-
-    <section class="contact-area padding" id="contact" data-scroll-index="5">
-        <div class="container">
-
-            <!--contact-title-->
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-title">
-                        <h2 class="title">Get In Touch</h2>
-                    </div>
-                </div>
-            </div>
-
-            <!--contact form-->
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="contact-form">
-                        <form class="form" id="contact-form" action="contact.html">
-                            <div class="messages"></div>
-                            <div class="row">
-                                <div class="col-lg-6">
-                                    <div class="form-group">
-                                        <input id="form_name" class="form-control" type="text" name="name"
-                                            placeholder="Name *" required="required">
-                                    </div>
-                                </div>
-                                <div class="col-lg-6">
-                                    <div class="form-group">
-                                        <input id="form_email" class="form-control" type="email" name="email"
-                                            placeholder="Email *" required="required">
-                                    </div>
-                                </div>
-                                <div class="col-lg-6">
-                                    <div class="form-group">
-                                        <input id="form_number" class="form-control" type="text" name="number"
-                                            placeholder="Phone" required>
-                                    </div>
-                                </div>
-                                <div class="col-lg-6">
-                                    <div class="form-group">
-                                        <input id="form_subject" class="form-control" type="text" name="subject"
-                                            placeholder="Subject">
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form_-roup">
-                                        <textarea id="form_message" class="form-control" name="message"
-                                            placeholder="Message" rows="4" required="required"></textarea>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form_button text-center">
-                                        <button type="submit" class="y-button mt-5">MESSAGE ME</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-
-                <!--map-->
-                <div class="col-lg-4">
-                    <div id="map"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ====== END CONTACT ======  -->
-
-
-    <!-- ====== START FOOTER ======  -->
-    <footer class="footer">
-        <div class="container">
-
-            <!--footer top-->
-            <div class="footer_top">
-                <div class="row align-items-center">
-                    <div class="col-lg-6 col-md-12 mx-auto">
-                        <div class="footer-list">
-                            <ul>
-                                <li><a href="about.html">About</a></li>
-                                <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                                <li><a href="terms.html">Terms</a></li>
-                                <li><a href="disclaimer.html">Disclaimer</a></li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-2 col-md-12 ax-auto">
-                        <a class="navbar-brand" href="#home">
-                            <img src="img/methembe-logo.png" class="logo img-fluid" alt="Methembe logo"></a>
-                    </div>
-
-                    <div class="col-lg-4 col-md-12 mx-auto">
-                        <div class="social_link">
-                            <ul>
-                                <li><a href="https://github.com/justcode1105" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa fa-github"></i></a></li>
-                                <li><a href="https://github.com/justcode1105/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="Portfolio repository"><i class="fa fa-code-fork"></i></a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!--copyright-->
-            <div class="footer_copyright mt-5">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div class="copyright_text text-center">
-                            <p>Copyright &copy; MethembeDev personal portfolio&#44; All Rights Reserved &#10072; Designed
-                                by Methembe Nyoni
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- ====== END FOOTER ======  -->
-
-    <!-- ====== JS ======  -->
-
-    <!--jquery-3.3.1 js-->
     <script src="js/jquery-3.3.1.min.js"></script>
-
-    <!-- popper js -->
     <script src="js/popper.min.js"></script>
-
-    <!-- bootstrap js -->
     <script src="js/bootstrap.min.js"></script>
-
-    <!-- scrollIt js -->
-    <script src="js/scrollIt.min.js"></script>
-
-    <!-- countTo js -->
-    <script src="js/jquery.countTo.js"></script>
-
-    <!-- easypiechart js -->
-    <script src="js/jquery.easypiechart.js"></script>
-
-    <!-- filter js -->
-    <script src="js/jquery.filterizr.min.js"></script>
-
-    <!-- waypoints js -->
-    <script src="js/waypoints.min.js"></script>
-
-    <!-- owl carousel js -->
-    <script src="js/owl.carousel.min.js"></script>
-
-    <!-- validator js -->
-    <script src="js/validator.js"></script>
-
-    <!-- paroller js -->
-    <script src="js/jquery.paroller.min.js"></script>
-    <script>$('.jumbotron').paroller();</script>
-
-    <!-- maps js -->
-    <script src="js/gmaps.min.js"></script>
-    <script src="https://maps.googleapis.com/maps/api/js?v=3&sensor=false"></script>
-    <script src="js/map.js"></script>
-
-    <!-- coustom js -->
     <script src="js/main.js"></script>
-
-    <!-- lightbox js -->
-    <script src="js/lightbox.js"></script>
-
 </body>
-
 </html>
